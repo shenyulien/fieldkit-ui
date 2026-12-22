@@ -1,0 +1,89 @@
+{
+  "color": {
+    "$type": "color",
+    "white": { "$value": "#ffffff" },
+    "brand": {
+      "50": { "$value": "#eff6ff" },
+      "100": { "$value": "#e0e7ff" },
+      "600": { "$value": "#1e50bb" },
+      "700": { "$value": "#173f94" },
+      "800": { "$value": "#12327a" }
+    },
+    "slate": {
+      "50": { "$value": "#f8fafc" },
+      "100": { "$value": "#f3f4f6" },
+      "200": { "$value": "#e2e8f0" },
+      "400": { "$value": "#868e96" },
+      "500": { "$value": "#5a6577" },
+      "600": { "$value": "#495057" },
+      "700": { "$value": "#374151" },
+      "800": { "$value": "#1f2937" },
+      "900": { "$value": "#111827" }
+    },
+    "green": {
+      "100": { "$value": "#c6f6d5" },
+      "900": { "$value": "#22543d" }
+    },
+    "sky": {
+      "100": { "$value": "#bee3f8" },
+      "900": { "$value": "#2a4365" }
+    },
+    "purple": {
+      "100": { "$value": "#e9d8fd" },
+      "800": { "$value": "#553c9a" }
+    },
+    "red": {
+      "100": { "$value": "#fed7d7" },
+      "700": { "$value": "#b42318" },
+      "900": { "$value": "#742a2a" }
+    },
+    "orange": {
+      "100": { "$value": "#ffedd5" },
+      "700": { "$value": "#c2410c" }
+    },
+    "gray": {
+      "100": { "$value": "#edf2f7" },
+      "700": { "$value": "#4a5568" }
+    }
+  },
+  "space": {
+    "$type": "dimension",
+    "2": { "$value": "2px" },
+    "4": { "$value": "4px" },
+    "6": { "$value": "6px" },
+    "8": { "$value": "8px" },
+    "10": { "$value": "10px" },
+    "12": { "$value": "12px" },
+    "14": { "$value": "14px" },
+    "16": { "$value": "16px" },
+    "20": { "$value": "20px" },
+    "24": { "$value": "24px" },
+    "32": { "$value": "32px" }
+  },
+  "radius": {
+    "$type": "dimension",
+    "sm": { "$value": "6px" },
+    "md": { "$value": "8px" },
+    "pill": { "$value": "999px" }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "sans": { "$value": "system-ui, -apple-system, \"Segoe UI\", \"Noto Sans TC\", \"Microsoft JhengHei\", sans-serif" }
+    },
+    "size": {
+      "$type": "dimension",
+      "xs": { "$value": "0.75rem" },
+      "sm": { "$value": "0.8125rem" },
+      "md": { "$value": "0.875rem" },
+      "lg": { "$value": "1rem" },
+      "xl": { "$value": "1.15rem" }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular": { "$value": 400 },
+      "bold": { "$value": 700 },
+      "heavy": { "$value": 800 }
+    }
+  }
+}

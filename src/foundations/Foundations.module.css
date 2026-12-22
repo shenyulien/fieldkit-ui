@@ -1,0 +1,81 @@
+.heading {
+  margin: var(--space-24) 0 var(--space-8);
+  font-size: var(--font-size-xl);
+}
+
+.lead {
+  margin: 0 0 var(--space-12);
+  color: var(--color-text-secondary);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: var(--layout-section-gap);
+}
+
+.swatch {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--card-radius);
+  padding: var(--space-8);
+}
+
+.chip {
+  height: 48px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-subtle);
+  margin-bottom: var(--space-8);
+}
+
+.swatchName {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  word-break: break-all;
+}
+
+.swatchValue {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+}
+
+.statusRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+}
+
+.badge {
+  display: inline-block;
+  padding: var(--badge-padding-y) var(--badge-padding-x);
+  border-radius: var(--badge-radius);
+  font-size: var(--badge-font-size);
+  font-weight: var(--badge-font-weight);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  font-size: var(--font-size-sm);
+}
+
+.table th,
+.table td {
+  padding: var(--space-8) var(--space-12);
+  border-bottom: 1px solid var(--color-border-subtle);
+  text-align: left;
+}
+
+.table th {
+  background: var(--color-surface-subtle);
+}
+
+.sample {
+  display: inline-block;
+  min-width: 72px;
+  padding: var(--space-4) var(--space-8);
+  border-radius: var(--radius-sm);
+  font-weight: var(--font-weight-bold);
+}

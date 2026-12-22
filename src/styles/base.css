@@ -1,0 +1,23 @@
+/* 全域基礎樣式：只放 reset 與字體，元件樣式各自放在元件的 .module.css。
+   tokens.css 由 npm run tokens 產生，不要手改。 */
+@import './tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-surface-page);
+  color: var(--color-text-primary);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-md);
+  line-height: 1.5;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}

@@ -1,0 +1,11 @@
+node_modules/
+storybook-static/
+dist/
+coverage/
+*.log
+.DS_Store
+
+# 由 npm run tokens 產生
+src/styles/tokens.css
+src/tokens/tokens.js
+src/tokens/tokens.d.ts

@@ -1,0 +1,76 @@
+{
+  "color": {
+    "$type": "color",
+    "text": {
+      "primary": { "$value": "{color.slate.900}", "$description": "內文、標題" },
+      "secondary": { "$value": "{color.slate.500}", "$description": "次要文字；全站灰字一律用這個，已確認在白底與頁面底色上達 AA" },
+      "inverse": { "$value": "{color.white}" },
+      "link": { "$value": "{color.brand.600}" },
+      "danger": { "$value": "{color.red.700}", "$description": "逾期日期等需要警示的文字" }
+    },
+    "surface": {
+      "page": { "$value": "{color.slate.50}", "$description": "頁面底色" },
+      "card": { "$value": "{color.white}", "$description": "卡片：白底＋1px 框線，不用陰影" },
+      "subtle": { "$value": "{color.slate.100}", "$description": "表頭、次要區塊" },
+      "selected": { "$value": "{color.brand.50}" }
+    },
+    "border": {
+      "subtle": { "$value": "{color.slate.200}", "$description": "卡片、分隔線（裝飾性，不需達 3:1）" },
+      "control": { "$value": "{color.slate.400}", "$description": "輸入框、切換鈕外框（需達 3:1）" },
+      "strong": { "$value": "{color.slate.600}", "$description": "控制項 hover" }
+    },
+    "focus": {
+      "ring": { "$value": "{color.brand.600}" }
+    },
+    "action": {
+      "primary": {
+        "bg": { "$value": "{color.brand.600}" },
+        "bg-hover": { "$value": "{color.brand.700}" },
+        "bg-active": { "$value": "{color.brand.800}" },
+        "fg": { "$value": "{color.white}" }
+      }
+    },
+    "status": {
+      "available": {
+        "bg": { "$value": "{color.green.100}" },
+        "fg": { "$value": "{color.green.900}" }
+      },
+      "borrowed": {
+        "bg": { "$value": "{color.sky.100}" },
+        "fg": { "$value": "{color.sky.900}" }
+      },
+      "returned": {
+        "bg": { "$value": "{color.purple.100}" },
+        "fg": { "$value": "{color.purple.800}" },
+        "$description": "已歸還、待確認可出借"
+      },
+      "overdue": {
+        "bg": { "$value": "{color.red.100}" },
+        "fg": { "$value": "{color.red.900}" }
+      },
+      "abnormal": {
+        "bg": { "$value": "{color.orange.100}" },
+        "fg": { "$value": "{color.orange.700}" }
+      },
+      "retired": {
+        "bg": { "$value": "{color.gray.100}" },
+        "fg": { "$value": "{color.gray.700}" }
+      }
+    }
+  },
+  "layout": {
+    "$type": "dimension",
+    "card-padding": { "$value": "{space.14}" },
+    "section-gap": { "$value": "{space.12}" },
+    "field-gap-x": { "$value": "{space.10}" },
+    "field-gap-y": { "$value": "{space.8}" },
+    "content-max-width": { "$value": "1440px" }
+  },
+  "control": {
+    "$type": "dimension",
+    "height": { "$value": "36px" },
+    "padding-x": { "$value": "{space.10}" },
+    "padding-y": { "$value": "{space.6}" },
+    "radius": { "$value": "{radius.sm}" }
+  }
+}

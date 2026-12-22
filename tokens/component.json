@@ -1,0 +1,25 @@
+{
+  "card": {
+    "bg": { "$type": "color", "$value": "{color.surface.card}" },
+    "border": { "$type": "color", "$value": "{color.border.subtle}" },
+    "radius": { "$type": "dimension", "$value": "{radius.md}" },
+    "padding": { "$type": "dimension", "$value": "{layout.card-padding}" }
+  },
+  "chip": {
+    "bg": { "$type": "color", "$value": "{color.surface.card}" },
+    "fg": { "$type": "color", "$value": "{color.slate.700}" },
+    "border": { "$type": "color", "$value": "{color.border.control}" },
+    "border-hover": { "$type": "color", "$value": "{color.border.strong}" },
+    "bg-active": { "$type": "color", "$value": "{color.slate.800}" },
+    "fg-active": { "$type": "color", "$value": "{color.text.inverse}" },
+    "height": { "$type": "dimension", "$value": "{control.height}" },
+    "radius": { "$type": "dimension", "$value": "18px" }
+  },
+  "badge": {
+    "padding-x": { "$type": "dimension", "$value": "{space.10}" },
+    "padding-y": { "$type": "dimension", "$value": "{space.4}" },
+    "radius": { "$type": "dimension", "$value": "20px" },
+    "font-size": { "$type": "dimension", "$value": "{font.size.xs}" },
+    "font-weight": { "$type": "fontWeight", "$value": "{font.weight.bold}" }
+  }
+}
